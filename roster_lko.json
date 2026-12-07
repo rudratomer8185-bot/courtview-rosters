@@ -1,5 +1,6 @@
 {
   "title": "CONSTITUTION OF BENCHES AT HIGH COURT OF JUDICATURE AT ALLAHABAD, LUCKNOW",
+  "bench": "LKO",
   "effective_date": "2026-12-07",
   "order_date": "2026-12-04",
   "issuing_authority": "BY ORDER OF HON'BLE THE CHIEF JUSTICE",
@@ -16,6 +17,14 @@
             "Hon'ble Abdhesh Kumar Chaudhary, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "PIL (Civil)",
+            "Special Appeals",
+            "Environmental Matters",
+            "Land Acquisition Writs (from 2021)",
+            "Commercial Appellate Division Matters",
+            "Other Civil Matters"
+          ],
           "jurisdiction": [
             "Public Interest Litigations (Civil).",
             "Special Appeals.",
@@ -34,6 +43,13 @@
             "Hon'ble Amitabh Kumar Rai, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Family Court Appeals",
+            "Service Writs",
+            "Local / Development Authorities & Co-operative Societies Writs",
+            "Miscellaneous Writs (upto 2023)",
+            "Land Acquisition Writs (upto 2020)"
+          ],
           "jurisdiction": [
             "Family Court appeals.",
             "Service writs.",
@@ -51,6 +67,14 @@
             "Hon'ble Prashant Kumar, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Miscellaneous Writs (from 2024)",
+            "Tax Writs / Appeals / Applications",
+            "Article 228 Constitution of India",
+            "Company Appeals",
+            "Street Vendors / Hawkers (2009 Policy)",
+            "Human Rights Act, 1993"
+          ],
           "jurisdiction": [
             "Miscellaneous writs from the year 2024.",
             "Tax writs including recovery of tax, appeals and applications relating to direct and indirect tax matters.",
@@ -74,6 +98,13 @@
             "Hon'ble Rajeev Bharti, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Habeas Corpus Writs",
+            "Criminal Writs (from 01.01.2025)",
+            "Criminal Appeals (Rape & Sexual Offences)",
+            "Criminal Appeals (2006–2010)",
+            "Criminal Appeals (Jail > 10 years)"
+          ],
           "jurisdiction": [
             "Habeas Corpus writ petitions.",
             "Criminal writs from 01.01.2025.",
@@ -91,6 +122,16 @@
             "Hon'ble Syed Qamar Hasan Rizvi, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Capital Sentence Cases",
+            "Criminal PIL",
+            "Contempt Appeals",
+            "Criminal Appeals (from 2011)",
+            "MP / MLA / MLC Criminal Cases",
+            "Criminal Appeals (Jail > 10 years)",
+            "Criminal Writs (2024)",
+            "Acid Attack Matters"
+          ],
           "jurisdiction": [
             "Capital Sentence cases.",
             "Public Interest Litigations (Criminal).",
@@ -111,6 +152,13 @@
             "Hon'ble Babita Rani, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Leave to Appeal",
+            "Other Criminal Matters",
+            "Criminal Appeals (upto 2005)",
+            "Criminal Writs (upto 2023)",
+            "Criminal Appeals (Jail > 10 years)"
+          ],
           "jurisdiction": [
             "Leave to appeal starting from the oldest.",
             "All matters of Criminal nature (except provided elsewhere).",
@@ -127,10 +175,14 @@
         {
           "sl_no": 7,
           "court_no": 2,
+          "bench_code": null,
           "judges": [
             "Hon'ble Sangeeta Chandra, J."
           ],
           "listing_type": null,
+          "case_numbers_and_provisions": [
+            "Transferred Matters"
+          ],
           "jurisdiction": [
             "Transfered matters."
           ]
@@ -138,10 +190,16 @@
         {
           "sl_no": 8,
           "court_no": 5,
+          "bench_code": null,
           "judges": [
             "Hon'ble Irshad Ali, J."
           ],
           "listing_type": "Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Civil Writ Petitions (upto 2020)",
+            "Service Writ Petitions (upto 2015)",
+            "Assigned Matters"
+          ],
           "jurisdiction": [
             "All Civil Writ Petitions upto the year 2020.",
             "Service Writ Petitions upto the year 2015.",
@@ -151,10 +209,16 @@
         {
           "sl_no": 9,
           "court_no": 6,
+          "bench_code": null,
           "judges": [
             "Hon'ble Saurabh Lavania, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Consolidation & Board of Revenue Writs",
+            "U.P.Z.A. & L.R. Act / Land Revenue Act / U.P. Revenue Code",
+            "Article 227 (Consolidation / Revenue / Board of Revenue)"
+          ],
           "jurisdiction": [
             "Writs relating to Consolidation & Board of Revenue matters.",
             "Matters pertaining to U.P.Z.A. & L.R. Act, U.P. Land Revenue Act & U.P. Revenue Code.",
@@ -164,10 +228,23 @@
         {
           "sl_no": 10,
           "court_no": 7,
+          "bench_code": null,
           "judges": [
             "Hon'ble Jaspreet Singh, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "First Appeals",
+            "FAFO",
+            "Second Appeals",
+            "Waqf Appeal",
+            "Rent Control",
+            "SCC Revisions",
+            "Civil Revisions",
+            "Section 24 CPC",
+            "Arbitration Matters",
+            "Commercial Courts"
+          ],
           "jurisdiction": [
             "First Appeals.",
             "First Appeals From Orders.",
@@ -184,10 +261,20 @@
         {
           "sl_no": 11,
           "court_no": 8,
+          "bench_code": null,
           "judges": [
             "Hon'ble Manish Mathur, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Committee of Management Disputes",
+            "Educational Institutions & Education Matters",
+            "Society Matters",
+            "Tax Matters",
+            "Indian Stamp Act",
+            "Civil Writ Petitions (from 2021)",
+            "Other Civil Matters"
+          ],
           "jurisdiction": [
             "Writs relating to Disputes of Committee of Management.",
             "Matters pertaining to educational institutions and Education matters.",
@@ -201,10 +288,18 @@
         {
           "sl_no": 12,
           "court_no": 17,
+          "bench_code": null,
           "judges": [
             "Hon'ble Manish Kumar, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Civil Contempt",
+            "R.E.R.A. Appeals",
+            "Article 227",
+            "Company Matters",
+            "Section 439 Companies Act, 1956 (Winding up)"
+          ],
           "jurisdiction": [
             "Civil Contempt.",
             "R.E.R.A. Appeals.",
@@ -216,10 +311,14 @@
         {
           "sl_no": 13,
           "court_no": 18,
+          "bench_code": null,
           "judges": [
             "Hon'ble Shree Prakash Singh, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Service Writ Petitions — Govt. Service (from 2016)"
+          ],
           "jurisdiction": [
             "Service Writ Petitions (Government Service) from the year 2016."
           ]
@@ -227,10 +326,14 @@
         {
           "sl_no": 14,
           "court_no": 19,
+          "bench_code": null,
           "judges": [
             "Hon'ble Manjive Shukla, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Service Writ Petitions — Non-Govt. Service (from 2016)"
+          ],
           "jurisdiction": [
             "Service Writ Petitions (Other than Government Service) from the year 2016."
           ]
@@ -243,10 +346,18 @@
         {
           "sl_no": 15,
           "court_no": 12,
+          "bench_code": null,
           "judges": [
             "Hon'ble Rajeev Singh, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Sec. 482, 483 Cr.P.C. (Complaint cases)",
+            "Sec. 528, 529 BNSS, 2023 (Complaint cases)",
+            "Criminal Appeals (upto 2005)",
+            "Criminal Appeals (Jail > 7 yrs / Half sentence)",
+            "Minor Bail & Anticipatory Bail (upto 2025)"
+          ],
           "jurisdiction": [
             "All matters u/s 482, 483 Cr.P.C.(arising out of complaint cases).",
             "All matters u/s 528, 529 of Bharatiya Nagarik Suraksha Sanhita, 2023 (arising out of complaint cases).",
@@ -260,10 +371,15 @@
         {
           "sl_no": 16,
           "court_no": 13,
+          "bench_code": null,
           "judges": [
             "Hon'ble Karunesh Singh Pawar, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Sec. 482, 483 Cr.P.C. (Other than complaint cases)",
+            "Sec. 528, 529 BNSS, 2023 (Other than complaint cases)"
+          ],
           "jurisdiction": [
             "All matters u/s 482, 483 Cr.P.C. (other than complaint cases).",
             "All matters u/s 528, 529 of Bharatiya Nagarik Suraksha Sanhita, 2023 (other than complaint cases)."
@@ -272,10 +388,16 @@
         {
           "sl_no": 17,
           "court_no": 14,
+          "bench_code": null,
           "judges": [
             "Hon'ble Subhash Vidyarathi, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Major Bail & Anticipatory Bail (from 01.01.2026)",
+            "Juvenile Justice Act Revisions",
+            "Criminal Appeals (2015–2020)"
+          ],
           "jurisdiction": [
             "All Major Bail Applications from 01.01.2026.",
             "All Major Anticipatory Bail Applications from 01.01.2026.",
@@ -286,10 +408,23 @@
         {
           "sl_no": 18,
           "court_no": 15,
+          "bench_code": null,
           "judges": [
             "Hon'ble Brij Raj Singh, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "ED & CBI Matters",
+            "MP / MLA / MLC Criminal Cases",
+            "Other Criminal Matters",
+            "Leave to Appeal",
+            "Sec. 378, 407 Cr.P.C.",
+            "Sec. 419, 447 BNSS, 2023",
+            "Criminal Appeals (from 2021)",
+            "Criminal Appeals (Jail > 7 yrs / Half sentence)",
+            "Acid Attack Matters",
+            "Major Bail & Anticipatory Bail (upto 2025)"
+          ],
           "jurisdiction": [
             "All Criminal matters pertaining to Enforcement Directorate and CBI.",
             "All Criminal Cases Pertaining to Members of Parliament, Members of Legislative Assembly and Members of Legislative Council.",
@@ -308,10 +443,18 @@
         {
           "sl_no": 19,
           "court_no": 16,
+          "bench_code": null,
           "judges": [
             "Hon'ble Pramod Kumar Srivastava, J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Sec. 14A(2) SC/ST Act, 1989 Appeals",
+            "Sec. 372 Cr.P.C. / Sec. 413 BNSS, 2023",
+            "Criminal Appeals (2006–2014)",
+            "Criminal Appeals (Jail > 7 yrs / Half sentence)",
+            "Other Criminal Revisions"
+          ],
           "jurisdiction": [
             "All appeals u/s 14A(2) SC/ST (Prevention of Atrocities Act, 1989) against bail order of Special Court.",
             "Appeals and Applications U/s 372 Cr.P.C. starting from the oldest.",
@@ -325,10 +468,16 @@
         {
           "sl_no": 20,
           "court_no": 27,
+          "bench_code": null,
           "judges": [
             "Hon'ble Zafeer Ahmed J."
           ],
           "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "case_numbers_and_provisions": [
+            "Minor Bail Applications (from 01.01.2026)",
+            "Minor Anticipatory Bail Applications (from 01.01.2026)",
+            "Sec. 389(2) Cr.P.C. / Sec. 430(2) BNSS"
+          ],
           "jurisdiction": [
             "All Minor Bail Applications from 01.01.2026.",
             "All Minor Anticipatory Bail Applications from 01.01.2026.",
@@ -351,4 +500,114 @@
     "Priority hearing of Criminal Revisions filed under Section 102 of the Juvenile Justice Act, 2015 and Habeas Corpus Writs."
   ]
 }
-```[cite: 1, 2, 3, 4]
+```[cite: 1, 2, 3, 4, 10]
+
+---
+
+### 2. Updated `RosterFeedSync.parseJson` for Kotlin
+
+Replace `RosterFeedSync.parseJson` with this implementation so it parses `sections[].benches[]` (with `jurisdiction` arrays and `case_numbers_and_provisions`) and also supports a flat `courts` array:
+
+```kotlin
+fun parseJson(jsonText: String): ImportedRosterData? {
+    return try {
+        val trimmed = jsonText.trim()
+        if (trimmed.startsWith("<")) return null
+
+        val root = JSONObject(trimmed)
+        val map = linkedMapOf<Int, ImportedJudgeJurisdiction>()
+
+        fun parseStringList(arr: JSONArray?): List<String> {
+            if (arr == null) return emptyList()
+            val out = mutableListOf<String>()
+            for (idx in 0 until arr.length()) {
+                val item = arr.optString(idx).trim()
+                if (item.isNotEmpty()) out.add(item)
+            }
+            return out
+        }
+
+        fun addBenchObject(obj: JSONObject, categoryFallback: String) {
+            val courtNo = obj.optInt("court_no", -1).takeIf { it > 0 }
+                ?: obj.optInt("courtNo", -1).takeIf { it > 0 }
+                ?: -1
+            if (courtNo <= 0) return
+
+            val benchCode = obj.optString("bench_code").ifBlank {
+                obj.optString("benchCode").ifBlank { null }
+            }
+            val category = obj.optString("category", categoryFallback).ifBlank { categoryFallback }
+
+            val baseJudges = parseStringList(obj.optJSONArray("judges"))
+            val formattedJudges = if (benchCode != null && baseJudges.isNotEmpty()) {
+                baseJudges.mapIndexed { idx, jName ->
+                    if (idx == baseJudges.lastIndex && !jName.contains("($benchCode)")) {
+                        "$jName ($benchCode)"
+                    } else {
+                        jName
+                    }
+                }
+            } else {
+                baseJudges
+            }
+
+            val jurArr = obj.optJSONArray("jurisdiction")
+            val jurisdictionText = if (jurArr != null) {
+                parseStringList(jurArr).joinToString(" • ")
+            } else {
+                obj.optString("jurisdiction").trim()
+            }
+
+            val keywords = mutableListOf<String>()
+            keywords.addAll(parseStringList(obj.optJSONArray("case_numbers_and_provisions")).map { it.lowercase(Locale.ROOT) })
+            keywords.addAll(parseStringList(obj.optJSONArray("keywords")).map { it.lowercase(Locale.ROOT) })
+            if (jurisdictionText.isNotEmpty()) {
+                keywords.add(jurisdictionText.lowercase(Locale.ROOT))
+            }
+
+            map[courtNo] = ImportedJudgeJurisdiction(
+                courtNo = courtNo,
+                benchCode = benchCode,
+                category = category,
+                judges = formattedJudges,
+                jurisdiction = jurisdictionText,
+                keywords = keywords.distinct()
+            )
+        }
+
+        val sectionsArr = root.optJSONArray("sections")
+        if (sectionsArr != null) {
+            for (s in 0 until sectionsArr.length()) {
+                val secObj = sectionsArr.optJSONObject(s) ?: continue
+                val secCategory = secObj.optString("category", "GENERAL")
+                val benchesArr = secObj.optJSONArray("benches") ?: continue
+                for (b in 0 until benchesArr.length()) {
+                    val benchObj = benchesArr.optJSONObject(b) ?: continue
+                    addBenchObject(benchObj, secCategory)
+                }
+            }
+        }
+
+        val courtsArr = root.optJSONArray("courts")
+        if (courtsArr != null) {
+            for (i in 0 until courtsArr.length()) {
+                val cObj = courtsArr.optJSONObject(i) ?: continue
+                addBenchObject(cObj, "GENERAL")
+            }
+        }
+
+        if (map.isEmpty()) return null
+
+        val effectiveDate = root.optString("effective_date").ifBlank {
+            root.optString("effectiveFrom", "")
+        }
+
+        ImportedRosterData(
+            bench = root.optString("bench", "LKO"),
+            effectiveFrom = effectiveDate,
+            byCourt = map
+        )
+    } catch (_: Exception) {
+        null
+    }
+}
