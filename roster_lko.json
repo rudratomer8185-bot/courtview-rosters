@@ -1,0 +1,354 @@
+{
+  "title": "CONSTITUTION OF BENCHES AT HIGH COURT OF JUDICATURE AT ALLAHABAD, LUCKNOW",
+  "effective_date": "2026-12-07",
+  "order_date": "2026-12-04",
+  "issuing_authority": "BY ORDER OF HON'BLE THE CHIEF JUSTICE",
+  "sections": [
+    {
+      "category": "DIVISION BENCHES FOR CIVIL MATTERS",
+      "benches": [
+        {
+          "sl_no": 1,
+          "court_no": 1,
+          "bench_code": "DB-2",
+          "judges": [
+            "Hon'ble Rajan Roy, J.",
+            "Hon'ble Abdhesh Kumar Chaudhary, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Public Interest Litigations (Civil).",
+            "Special Appeals.",
+            "Environmental Matters.",
+            "Writs relating to Land Acquisition from the year 2021.",
+            "Matters pertaining to Commercial Appellate Division.",
+            "All Civil Matters (except provided elsewhere)."
+          ]
+        },
+        {
+          "sl_no": 2,
+          "court_no": 3,
+          "bench_code": "DB-4",
+          "judges": [
+            "Hon'ble Rajesh Singh Chauhan, J.",
+            "Hon'ble Amitabh Kumar Rai, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Family Court appeals.",
+            "Service writs.",
+            "Writs relating to local bodies, local authorities, development authorities and co-operative societies.",
+            "Miscellaneous writs upto the year 2023.",
+            "Writs relating to Land Acquisition upto the year 2020."
+          ]
+        },
+        {
+          "sl_no": 3,
+          "court_no": 4,
+          "bench_code": "DB-7",
+          "judges": [
+            "Hon'ble Pankaj Bhatia, J.",
+            "Hon'ble Prashant Kumar, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Miscellaneous writs from the year 2024.",
+            "Tax writs including recovery of tax, appeals and applications relating to direct and indirect tax matters.",
+            "Applications under Article 228 of the Constitution of India.",
+            "Company Appeals.",
+            "Writs relating to disputes of street vendors/hawkers/ Implementation of 2009 policy.",
+            "Writs relating to Human Rights Act, 1993."
+          ]
+        }
+      ]
+    },
+    {
+      "category": "DIVISION BENCHES FOR CRIMINAL MATTERS",
+      "benches": [
+        {
+          "sl_no": 4,
+          "court_no": 9,
+          "bench_code": "DB-3",
+          "judges": [
+            "Hon'ble Shekhar B. Saraf, J.",
+            "Hon'ble Rajeev Bharti, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Habeas Corpus writ petitions.",
+            "Criminal writs from 01.01.2025.",
+            "Criminal Appeals pertaining to rape and other sexual offences.",
+            "Listed Criminal Appeals from the year 2006 to 2010.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail for more than 10 years."
+          ]
+        },
+        {
+          "sl_no": 5,
+          "court_no": 10,
+          "bench_code": "DB-5",
+          "judges": [
+            "Hon'ble Rajnish Kumar, J.",
+            "Hon'ble Syed Qamar Hasan Rizvi, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Capital Sentence cases.",
+            "Public Interest Litigations (Criminal).",
+            "Contempt Appeals.",
+            "All Criminal Appeals from the year 2011.",
+            "All Criminal Cases pertaining to Members of Parliament, Members of Legislative Assembly and Members of Legislative Council.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail for more than 10 years.",
+            "Listed Criminal Writs of the year 2024.",
+            "All matters pertaining to Acid Attack."
+          ]
+        },
+        {
+          "sl_no": 6,
+          "court_no": 11,
+          "bench_code": "DB-6",
+          "judges": [
+            "Hon'ble Abdul Moin, J.",
+            "Hon'ble Babita Rani, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Leave to appeal starting from the oldest.",
+            "All matters of Criminal nature (except provided elsewhere).",
+            "Listed Criminal Appeals upto the year 2005.",
+            "Listed Criminal Writs upto the year 2023.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail for more than 10 years."
+          ]
+        }
+      ]
+    },
+    {
+      "category": "SINGLE JUDGE BENCHES FOR CIVIL MATTERS",
+      "benches": [
+        {
+          "sl_no": 7,
+          "court_no": 2,
+          "judges": [
+            "Hon'ble Sangeeta Chandra, J."
+          ],
+          "listing_type": null,
+          "jurisdiction": [
+            "Transfered matters."
+          ]
+        },
+        {
+          "sl_no": 8,
+          "court_no": 5,
+          "judges": [
+            "Hon'ble Irshad Ali, J."
+          ],
+          "listing_type": "Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All Civil Writ Petitions upto the year 2020.",
+            "Service Writ Petitions upto the year 2015.",
+            "Assigned Matters."
+          ]
+        },
+        {
+          "sl_no": 9,
+          "court_no": 6,
+          "judges": [
+            "Hon'ble Saurabh Lavania, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Writs relating to Consolidation & Board of Revenue matters.",
+            "Matters pertaining to U.P.Z.A. & L.R. Act, U.P. Land Revenue Act & U.P. Revenue Code.",
+            "Matters under Article 227 pertaining to Consolidation, U.P.Z.A. & L.R. Act, U.P. Lnd Revenue Act & U.P. Revenue Code, Board of Revenue."
+          ]
+        },
+        {
+          "sl_no": 10,
+          "court_no": 7,
+          "judges": [
+            "Hon'ble Jaspreet Singh, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "First Appeals.",
+            "First Appeals From Orders.",
+            "Second Appeals.",
+            "Waqf Appeal.",
+            "Rent Control matters.",
+            "Small Cause Courts revisions.",
+            "Civil revisions.",
+            "Applications u/s Section 24 CPC.",
+            "All Arbitration Matters.",
+            "Matters relating to Commercial Courts."
+          ]
+        },
+        {
+          "sl_no": 11,
+          "court_no": 8,
+          "judges": [
+            "Hon'ble Manish Mathur, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Writs relating to Disputes of Committee of Management.",
+            "Matters pertaining to educational institutions and Education matters.",
+            "Matters pertaining to Society Matters.",
+            "All Tax Matters.",
+            "Matters related to Indian Stamp Act.",
+            "All Civil Writ Petitions from the year 2021.",
+            "All Civil Matters except provided elsewhere."
+          ]
+        },
+        {
+          "sl_no": 12,
+          "court_no": 17,
+          "judges": [
+            "Hon'ble Manish Kumar, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Civil Contempt.",
+            "R.E.R.A. Appeals.",
+            "Matters under Article 227 (except provided elsewhere).",
+            "All Company Matters.",
+            "Applications upto the stage of winding up proceeding under section 439 of the Companies Act, 1956."
+          ]
+        },
+        {
+          "sl_no": 13,
+          "court_no": 18,
+          "judges": [
+            "Hon'ble Shree Prakash Singh, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Service Writ Petitions (Government Service) from the year 2016."
+          ]
+        },
+        {
+          "sl_no": 14,
+          "court_no": 19,
+          "judges": [
+            "Hon'ble Manjive Shukla, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "Service Writ Petitions (Other than Government Service) from the year 2016."
+          ]
+        }
+      ]
+    },
+    {
+      "category": "SINGLE JUDGE BENCHES FOR CRIMINAL MATTERS",
+      "benches": [
+        {
+          "sl_no": 15,
+          "court_no": 12,
+          "judges": [
+            "Hon'ble Rajeev Singh, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All matters u/s 482, 483 Cr.P.C.(arising out of complaint cases).",
+            "All matters u/s 528, 529 of Bharatiya Nagarik Suraksha Sanhita, 2023 (arising out of complaint cases).",
+            "Listed Criminal appeals upto the year 2005.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail for more than 7 years.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail and have served half the sentence.",
+            "All Minor Bail Applications upto the year 2025.",
+            "All Minor Anticipatory Bail Applications upto the year 2025."
+          ]
+        },
+        {
+          "sl_no": 16,
+          "court_no": 13,
+          "judges": [
+            "Hon'ble Karunesh Singh Pawar, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All matters u/s 482, 483 Cr.P.C. (other than complaint cases).",
+            "All matters u/s 528, 529 of Bharatiya Nagarik Suraksha Sanhita, 2023 (other than complaint cases)."
+          ]
+        },
+        {
+          "sl_no": 17,
+          "court_no": 14,
+          "judges": [
+            "Hon'ble Subhash Vidyarathi, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All Major Bail Applications from 01.01.2026.",
+            "All Major Anticipatory Bail Applications from 01.01.2026.",
+            "Criminal Revisions relating to Juvenile Justice Act.",
+            "Listed Criminal appeals from the year 2015 to 2020."
+          ]
+        },
+        {
+          "sl_no": 18,
+          "court_no": 15,
+          "judges": [
+            "Hon'ble Brij Raj Singh, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All Criminal matters pertaining to Enforcement Directorate and CBI.",
+            "All Criminal Cases Pertaining to Members of Parliament, Members of Legislative Assembly and Members of Legislative Council.",
+            "All Criminal Matters (except provided elsewhere).",
+            "Leave to appeal starting from the oldest.",
+            "All matters u/s 378, 407 Cr.P.C.",
+            "All matters u/s 419, 447 of Bharatiya Nagarik Suraksha Sanhita, 2023.",
+            "Listed Criminal appeals from the year 2021.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail for more than 7 years.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail and have served half the sentence.",
+            "All matters pertaining to Acid Attack.",
+            "All Major Bail Applications upto the year 2025.",
+            "All Major Anticipatory Bail Applications upto the year 2025."
+          ]
+        },
+        {
+          "sl_no": 19,
+          "court_no": 16,
+          "judges": [
+            "Hon'ble Pramod Kumar Srivastava, J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All appeals u/s 14A(2) SC/ST (Prevention of Atrocities Act, 1989) against bail order of Special Court.",
+            "Appeals and Applications U/s 372 Cr.P.C. starting from the oldest.",
+            "Appeals and Applications u/s 413 of Bharatiya Nagarik Suraksha Sanhita, 2023.",
+            "Listed Criminal appeals from the year 2006 to 2014.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail for more than 7 years.",
+            "Criminal Appeals (Irrespective of the year of appeal) in which Appellant is in jail and have served half the sentence.",
+            "All Criminal Revisions (except provided elsewhere)."
+          ]
+        },
+        {
+          "sl_no": 20,
+          "court_no": 27,
+          "judges": [
+            "Hon'ble Zafeer Ahmed J."
+          ],
+          "listing_type": "Fresh and Listed (e-Court/Physical):- (Order, Admission and Hearing)",
+          "jurisdiction": [
+            "All Minor Bail Applications from 01.01.2026.",
+            "All Minor Anticipatory Bail Applications from 01.01.2026.",
+            "Application U/s 389(2) Cr.P.C./ 430 (2) B.N.S.S."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The Administrative Order dated 16.12.2013 regarding part heard and tied up cases will continue in operation.",
+    "Mentioning of a newly fresh case for listing, if any, shall be made before the Bench having the jurisdiction over the matter as per the Constitution of Benches.",
+    "Mentioning of a case, if any, shall be made before the Bench having the jurisdiction over the matter as per the Constitution of Benches except Part Heard and Tied Up matters.",
+    "Criminal Appeals of the Convicts in Custody for more than seven years shall be listed at the Top of the List for priority hearing.",
+    "Priority hearing of all Supreme Court Expedited matters.",
+    "Priority hearing of matters relating to Acid Attack.",
+    "Priority hearing of old criminal matters for final disposal, Capital Sentence cases, criminal appeals where the accused has undergone more than half the sentence in view of Section 436A Cr.P.C. and the accused is in jail.",
+    "Priority hearing of matters relating to murder, rape, dacoity and kidnapping.",
+    "Priority hearing of those cases wherein mediation is successful.",
+    "Priority hearing of Criminal Revisions filed under Section 102 of the Juvenile Justice Act, 2015 and Habeas Corpus Writs."
+  ]
+}
+```[cite: 1, 2, 3, 4]
